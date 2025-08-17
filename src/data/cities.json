@@ -1,0 +1,92 @@
+[
+  {
+    "city": "New York",
+    "country": "US",
+    "country_name": "United States",
+    "region": "Northeast",
+    "timezone": "America/New_York",
+    "currency": "USD",
+    "language": "English"
+  },
+  {
+    "city": "Los Angeles",
+    "country": "US",
+    "country_name": "United States",
+    "region": "West Coast",
+    "timezone": "America/Los_Angeles",
+    "currency": "USD",
+    "language": "English"
+  },
+  {
+    "city": "Chicago",
+    "country": "US",
+    "country_name": "United States",
+    "region": "Midwest",
+    "timezone": "America/Chicago",
+    "currency": "USD",
+    "language": "English"
+  },
+  {
+    "city": "Houston",
+    "country": "US",
+    "country_name": "United States",
+    "region": "South",
+    "timezone": "America/Chicago",
+    "currency": "USD",
+    "language": "English"
+  },
+  {
+    "city": "Phoenix",
+    "country": "US",
+    "country_name": "United States",
+    "region": "Southwest",
+    "timezone": "America/Denver",
+    "currency": "USD",
+    "language": "English"
+  },
+  {
+    "city": "Philadelphia",
+    "country": "US",
+    "country_name": "United States",
+    "region": "Northeast",
+    "timezone": "America/New_York",
+    "currency": "USD",
+    "language": "English"
+  },
+  {
+    "city": "San Antonio",
+    "country": "US",
+    "country_name": "United States",
+    "region": "South",
+    "timezone": "America/Chicago",
+    "currency": "USD",
+    "language": "English"
+  },
+  {
+    "city": "San Diego",
+    "country": "US",
+    "country_name": "United States",
+    "region": "West Coast",
+    "timezone": "America/Los_Angeles",
+    "currency": "USD",
+    "language": "English"
+  },
+  {
+    "city": "Dallas",
+    "country": "US",
+    "country_name": "United States",
+    "region": "South",
+    "timezone": "America/Chicago",
+    "currency": "USD",
+    "language": "English"
+  },
+  {
+    "city": "San Jose",
+    "country": "US",
+    "country_name": "United States",
+    "region": "West Coast",
+    "timezone": "America/Los_Angeles",
+    "currency": "USD",
+    "language": "English"
+  }
+]

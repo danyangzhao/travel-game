@@ -1,0 +1,522 @@
+{
+  "New York": [
+    {
+      "hotel_id": "NYC01",
+      "name": "The Plaza",
+      "stars": 5,
+      "price_per_night_usd": 800,
+      "neighborhood": "Midtown",
+      "walk_score": 90,
+      "tags": ["luxury", "historic", "chain"],
+      "description": "Iconic luxury hotel in the heart of Manhattan"
+    },
+    {
+      "hotel_id": "NYC02",
+      "name": "The Standard High Line",
+      "stars": 4,
+      "price_per_night_usd": 350,
+      "neighborhood": "Meatpacking District",
+      "walk_score": 85,
+      "tags": ["boutique", "design"],
+      "description": "Modern boutique hotel near the High Line"
+    },
+    {
+      "hotel_id": "NYC03",
+      "name": "Pod Times Square",
+      "stars": 3,
+      "price_per_night_usd": 150,
+      "neighborhood": "Times Square",
+      "walk_score": 95,
+      "tags": ["value", "chain"],
+      "description": "Budget-friendly hotel in Times Square"
+    },
+    {
+      "hotel_id": "NYC04",
+      "name": "The Greenwich Hotel",
+      "stars": 5,
+      "price_per_night_usd": 600,
+      "neighborhood": "Tribeca",
+      "walk_score": 88,
+      "tags": ["luxury", "boutique"],
+      "description": "Exclusive boutique hotel in trendy Tribeca"
+    },
+    {
+      "hotel_id": "NYC05",
+      "name": "Yotel New York",
+      "stars": 3,
+      "price_per_night_usd": 120,
+      "neighborhood": "Hell's Kitchen",
+      "walk_score": 82,
+      "tags": ["value", "modern"],
+      "description": "Modern budget hotel with tech amenities"
+    }
+  ],
+  "Los Angeles": [
+    {
+      "hotel_id": "LAX01",
+      "name": "The Beverly Hills Hotel",
+      "stars": 5,
+      "price_per_night_usd": 900,
+      "neighborhood": "Beverly Hills",
+      "walk_score": 75,
+      "tags": ["luxury", "historic", "chain"],
+      "description": "Legendary luxury hotel in Beverly Hills"
+    },
+    {
+      "hotel_id": "LAX02",
+      "name": "Ace Hotel Downtown LA",
+      "stars": 4,
+      "price_per_night_usd": 250,
+      "neighborhood": "Downtown",
+      "walk_score": 85,
+      "tags": ["boutique", "design"],
+      "description": "Hip boutique hotel in revitalized downtown"
+    },
+    {
+      "hotel_id": "LAX03",
+      "name": "Motel 6 Hollywood",
+      "stars": 2,
+      "price_per_night_usd": 80,
+      "neighborhood": "Hollywood",
+      "walk_score": 78,
+      "tags": ["value", "chain"],
+      "description": "Budget motel near Hollywood attractions"
+    },
+    {
+      "hotel_id": "LAX04",
+      "name": "The Line Hotel",
+      "stars": 4,
+      "price_per_night_usd": 280,
+      "neighborhood": "Koreatown",
+      "walk_score": 80,
+      "tags": ["boutique", "modern"],
+      "description": "Contemporary boutique hotel in Koreatown"
+    },
+    {
+      "hotel_id": "LAX05",
+      "name": "Hotel Figueroa",
+      "stars": 4,
+      "price_per_night_usd": 220,
+      "neighborhood": "Downtown",
+      "walk_score": 88,
+      "tags": ["historic", "boutique"],
+      "description": "Historic hotel with modern amenities"
+    }
+  ],
+  "Chicago": [
+    {
+      "hotel_id": "CHI01",
+      "name": "The Peninsula Chicago",
+      "stars": 5,
+      "price_per_night_usd": 700,
+      "neighborhood": "Magnificent Mile",
+      "walk_score": 92,
+      "tags": ["luxury", "chain"],
+      "description": "Luxury hotel on the Magnificent Mile"
+    },
+    {
+      "hotel_id": "CHI02",
+      "name": "Ace Hotel Chicago",
+      "stars": 4,
+      "price_per_night_usd": 200,
+      "neighborhood": "West Loop",
+      "walk_score": 85,
+      "tags": ["boutique", "design"],
+      "description": "Trendy boutique hotel in West Loop"
+    },
+    {
+      "hotel_id": "CHI03",
+      "name": "Holiday Inn Express Downtown",
+      "stars": 3,
+      "price_per_night_usd": 140,
+      "neighborhood": "River North",
+      "walk_score": 88,
+      "tags": ["value", "chain"],
+      "description": "Comfortable budget option in River North"
+    },
+    {
+      "hotel_id": "CHI04",
+      "name": "The Robey",
+      "stars": 4,
+      "price_per_night_usd": 180,
+      "neighborhood": "Wicker Park",
+      "walk_score": 90,
+      "tags": ["boutique", "modern"],
+      "description": "Art deco boutique hotel in Wicker Park"
+    },
+    {
+      "hotel_id": "CHI05",
+      "name": "Chicago Athletic Association",
+      "stars": 4,
+      "price_per_night_usd": 300,
+      "neighborhood": "Loop",
+      "walk_score": 95,
+      "tags": ["historic", "boutique"],
+      "description": "Historic athletic club turned boutique hotel"
+    }
+  ],
+  "Houston": [
+    {
+      "hotel_id": "HOU01",
+      "name": "The Post Oak Hotel",
+      "stars": 5,
+      "price_per_night_usd": 400,
+      "neighborhood": "Uptown",
+      "walk_score": 70,
+      "tags": ["luxury", "modern"],
+      "description": "Luxury hotel in Houston's Uptown district"
+    },
+    {
+      "hotel_id": "HOU02",
+      "name": "Hotel ZaZa Museum District",
+      "stars": 4,
+      "price_per_night_usd": 250,
+      "neighborhood": "Museum District",
+      "walk_score": 85,
+      "tags": ["boutique", "design"],
+      "description": "Boutique hotel near Houston's museums"
+    },
+    {
+      "hotel_id": "HOU03",
+      "name": "Comfort Inn Downtown",
+      "stars": 3,
+      "price_per_night_usd": 100,
+      "neighborhood": "Downtown",
+      "walk_score": 80,
+      "tags": ["value", "chain"],
+      "description": "Affordable downtown accommodation"
+    },
+    {
+      "hotel_id": "HOU04",
+      "name": "The Lancaster Hotel",
+      "stars": 4,
+      "price_per_night_usd": 180,
+      "neighborhood": "Theater District",
+      "walk_score": 88,
+      "tags": ["historic", "boutique"],
+      "description": "Historic boutique hotel in Theater District"
+    },
+    {
+      "hotel_id": "HOU05",
+      "name": "Aloft Houston Downtown",
+      "stars": 3,
+      "price_per_night_usd": 120,
+      "neighborhood": "Downtown",
+      "walk_score": 82,
+      "tags": ["modern", "chain"],
+      "description": "Modern budget hotel with tech amenities"
+    }
+  ],
+  "Phoenix": [
+    {
+      "hotel_id": "PHX01",
+      "name": "The Phoenician",
+      "stars": 5,
+      "price_per_night_usd": 500,
+      "neighborhood": "Scottsdale",
+      "walk_score": 65,
+      "tags": ["luxury", "resort"],
+      "description": "Luxury resort in Scottsdale"
+    },
+    {
+      "hotel_id": "PHX02",
+      "name": "Hotel Valley Ho",
+      "stars": 4,
+      "price_per_night_usd": 200,
+      "neighborhood": "Old Town Scottsdale",
+      "walk_score": 85,
+      "tags": ["boutique", "historic"],
+      "description": "Mid-century modern boutique hotel"
+    },
+    {
+      "hotel_id": "PHX03",
+      "name": "Best Western Downtown",
+      "stars": 3,
+      "price_per_night_usd": 90,
+      "neighborhood": "Downtown",
+      "walk_score": 78,
+      "tags": ["value", "chain"],
+      "description": "Budget hotel in downtown Phoenix"
+    },
+    {
+      "hotel_id": "PHX04",
+      "name": "The Camby",
+      "stars": 4,
+      "price_per_night_usd": 180,
+      "neighborhood": "Biltmore",
+      "walk_score": 75,
+      "tags": ["boutique", "modern"],
+      "description": "Contemporary boutique hotel in Biltmore"
+    },
+    {
+      "hotel_id": "PHX05",
+      "name": "Found:RE Phoenix",
+      "stars": 4,
+      "price_per_night_usd": 160,
+      "neighborhood": "Melrose District",
+      "walk_score": 80,
+      "tags": ["boutique", "art"],
+      "description": "Art-focused boutique hotel"
+    }
+  ],
+  "Philadelphia": [
+    {
+      "hotel_id": "PHL01",
+      "name": "The Rittenhouse Hotel",
+      "stars": 5,
+      "price_per_night_usd": 450,
+      "neighborhood": "Rittenhouse Square",
+      "walk_score": 92,
+      "tags": ["luxury", "historic"],
+      "description": "Luxury hotel overlooking Rittenhouse Square"
+    },
+    {
+      "hotel_id": "PHL02",
+      "name": "The Logan Philadelphia",
+      "stars": 4,
+      "price_per_night_usd": 220,
+      "neighborhood": "Logan Square",
+      "walk_score": 88,
+      "tags": ["boutique", "modern"],
+      "description": "Contemporary boutique hotel in Logan Square"
+    },
+    {
+      "hotel_id": "PHL03",
+      "name": "Holiday Inn Express Center City",
+      "stars": 3,
+      "price_per_night_usd": 120,
+      "neighborhood": "Center City",
+      "walk_score": 90,
+      "tags": ["value", "chain"],
+      "description": "Budget hotel in Center City"
+    },
+    {
+      "hotel_id": "PHL04",
+      "name": "Morris House Hotel",
+      "stars": 4,
+      "price_per_night_usd": 180,
+      "neighborhood": "Society Hill",
+      "walk_score": 85,
+      "tags": ["historic", "boutique"],
+      "description": "Historic boutique hotel in Society Hill"
+    },
+    {
+      "hotel_id": "PHL05",
+      "name": "Kimpton Hotel Monaco",
+      "stars": 4,
+      "price_per_night_usd": 200,
+      "neighborhood": "Old City",
+      "walk_score": 95,
+      "tags": ["boutique", "design"],
+      "description": "Design-focused boutique hotel in Old City"
+    }
+  ],
+  "San Antonio": [
+    {
+      "hotel_id": "SAT01",
+      "name": "Hotel Emma",
+      "stars": 5,
+      "price_per_night_usd": 350,
+      "neighborhood": "Pearl District",
+      "walk_score": 85,
+      "tags": ["luxury", "historic"],
+      "description": "Luxury hotel in historic Pearl Brewery"
+    },
+    {
+      "hotel_id": "SAT02",
+      "name": "Hotel Contessa",
+      "stars": 4,
+      "price_per_night_usd": 180,
+      "neighborhood": "River Walk",
+      "walk_score": 90,
+      "tags": ["boutique", "river"],
+      "description": "Boutique hotel on the River Walk"
+    },
+    {
+      "hotel_id": "SAT03",
+      "name": "Comfort Inn Alamo",
+      "stars": 3,
+      "price_per_night_usd": 90,
+      "neighborhood": "Downtown",
+      "walk_score": 82,
+      "tags": ["value", "chain"],
+      "description": "Budget hotel near the Alamo"
+    },
+    {
+      "hotel_id": "SAT04",
+      "name": "The St. Anthony",
+      "stars": 4,
+      "price_per_night_usd": 160,
+      "neighborhood": "Downtown",
+      "walk_score": 88,
+      "tags": ["historic", "boutique"],
+      "description": "Historic boutique hotel in downtown"
+    },
+    {
+      "hotel_id": "SAT05",
+      "name": "Hotel Havana",
+      "stars": 3,
+      "price_per_night_usd": 140,
+      "neighborhood": "River Walk",
+      "walk_score": 85,
+      "tags": ["boutique", "historic"],
+      "description": "Charming boutique hotel on the River Walk"
+    }
+  ],
+  "San Diego": [
+    {
+      "hotel_id": "SAN01",
+      "name": "Hotel del Coronado",
+      "stars": 5,
+      "price_per_night_usd": 600,
+      "neighborhood": "Coronado",
+      "walk_score": 80,
+      "tags": ["luxury", "historic", "beach"],
+      "description": "Historic luxury hotel on Coronado Beach"
+    },
+    {
+      "hotel_id": "SAN02",
+      "name": "The US Grant",
+      "stars": 4,
+      "price_per_night_usd": 250,
+      "neighborhood": "Gaslamp Quarter",
+      "walk_score": 92,
+      "tags": ["historic", "boutique"],
+      "description": "Historic boutique hotel in Gaslamp Quarter"
+    },
+    {
+      "hotel_id": "SAN03",
+      "name": "Best Western Plus Bayside",
+      "stars": 3,
+      "price_per_night_usd": 110,
+      "neighborhood": "Downtown",
+      "walk_score": 85,
+      "tags": ["value", "chain"],
+      "description": "Budget hotel with bay views"
+    },
+    {
+      "hotel_id": "SAN04",
+      "name": "The Sofia Hotel",
+      "stars": 4,
+      "price_per_night_usd": 180,
+      "neighborhood": "Gaslamp Quarter",
+      "walk_score": 90,
+      "tags": ["boutique", "modern"],
+      "description": "Contemporary boutique hotel in Gaslamp"
+    },
+    {
+      "hotel_id": "SAN05",
+      "name": "Inn at the Park",
+      "stars": 3,
+      "price_per_night_usd": 130,
+      "neighborhood": "Balboa Park",
+      "walk_score": 88,
+      "tags": ["boutique", "park"],
+      "description": "Charming boutique hotel near Balboa Park"
+    }
+  ],
+  "Dallas": [
+    {
+      "hotel_id": "DFW01",
+      "name": "The Ritz-Carlton Dallas",
+      "stars": 5,
+      "price_per_night_usd": 500,
+      "neighborhood": "Uptown",
+      "walk_score": 75,
+      "tags": ["luxury", "chain"],
+      "description": "Luxury hotel in Dallas Uptown"
+    },
+    {
+      "hotel_id": "DFW02",
+      "name": "The Joule",
+      "stars": 4,
+      "price_per_night_usd": 280,
+      "neighborhood": "Downtown",
+      "walk_score": 88,
+      "tags": ["boutique", "design"],
+      "description": "Design-focused boutique hotel downtown"
+    },
+    {
+      "hotel_id": "DFW03",
+      "name": "Comfort Inn Downtown",
+      "stars": 3,
+      "price_per_night_usd": 100,
+      "neighborhood": "Downtown",
+      "walk_score": 82,
+      "tags": ["value", "chain"],
+      "description": "Budget hotel in downtown Dallas"
+    },
+    {
+      "hotel_id": "DFW04",
+      "name": "Hotel ZaZa Dallas",
+      "stars": 4,
+      "price_per_night_usd": 220,
+      "neighborhood": "Uptown",
+      "walk_score": 80,
+      "tags": ["boutique", "modern"],
+      "description": "Modern boutique hotel in Uptown"
+    },
+    {
+      "hotel_id": "DFW05",
+      "name": "The Adolphus",
+      "stars": 4,
+      "price_per_night_usd": 200,
+      "neighborhood": "Downtown",
+      "walk_score": 85,
+      "tags": ["historic", "boutique"],
+      "description": "Historic boutique hotel in downtown"
+    }
+  ],
+  "San Jose": [
+    {
+      "hotel_id": "SJC01",
+      "name": "The Fairmont San Jose",
+      "stars": 5,
+      "price_per_night_usd": 350,
+      "neighborhood": "Downtown",
+      "walk_score": 85,
+      "tags": ["luxury", "chain"],
+      "description": "Luxury hotel in downtown San Jose"
+    },
+    {
+      "hotel_id": "SJC02",
+      "name": "Hotel De Anza",
+      "stars": 4,
+      "price_per_night_usd": 180,
+      "neighborhood": "Downtown",
+      "walk_score": 88,
+      "tags": ["historic", "boutique"],
+      "description": "Historic boutique hotel in downtown"
+    },
+    {
+      "hotel_id": "SJC03",
+      "name": "Holiday Inn Express Downtown",
+      "stars": 3,
+      "price_per_night_usd": 110,
+      "neighborhood": "Downtown",
+      "walk_score": 80,
+      "tags": ["value", "chain"],
+      "description": "Budget hotel in downtown San Jose"
+    },
+    {
+      "hotel_id": "SJC04",
+      "name": "AC Hotel San Jose Downtown",
+      "stars": 4,
+      "price_per_night_usd": 160,
+      "neighborhood": "Downtown",
+      "walk_score": 82,
+      "tags": ["modern", "chain"],
+      "description": "Modern hotel in downtown San Jose"
+    },
+    {
+      "hotel_id": "SJC05",
+      "name": "The Westin San Jose",
+      "stars": 4,
+      "price_per_night_usd": 200,
+      "neighborhood": "Downtown",
+      "walk_score": 85,
+      "tags": ["modern", "chain"],
+      "description": "Contemporary hotel in downtown"
+    }
+  ]
+}

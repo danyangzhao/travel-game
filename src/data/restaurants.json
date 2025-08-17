@@ -1,0 +1,572 @@
+{
+  "New York": [
+    {
+      "id": "NYC_REST_01",
+      "name": "Le Bernardin",
+      "cuisine": "French Seafood",
+      "price_range": "$$$$",
+      "neighborhood": "Midtown",
+      "rating": 4.8,
+      "tags": ["fine_dining", "seafood", "luxury"],
+      "description": "World-renowned French seafood restaurant",
+      "avg_meal_cost": 200
+    },
+    {
+      "id": "NYC_REST_02",
+      "name": "Katz's Delicatessen",
+      "cuisine": "Jewish Deli",
+      "price_range": "$$",
+      "neighborhood": "Lower East Side",
+      "rating": 4.5,
+      "tags": ["deli", "historic", "local"],
+      "description": "Famous Jewish deli known for pastrami",
+      "avg_meal_cost": 25
+    },
+    {
+      "id": "NYC_REST_03",
+      "name": "Joe's Pizza",
+      "cuisine": "Pizza",
+      "price_range": "$",
+      "neighborhood": "Greenwich Village",
+      "rating": 4.3,
+      "tags": ["pizza", "casual", "local"],
+      "description": "Classic New York pizza joint",
+      "avg_meal_cost": 15
+    },
+    {
+      "id": "NYC_REST_04",
+      "name": "Eleven Madison Park",
+      "cuisine": "Contemporary American",
+      "price_range": "$$$$",
+      "neighborhood": "Flatiron",
+      "rating": 4.9,
+      "tags": ["fine_dining", "luxury", "award_winning"],
+      "description": "Three-Michelin-starred restaurant",
+      "avg_meal_cost": 350
+    },
+    {
+      "id": "NYC_REST_05",
+      "name": "Russ & Daughters",
+      "cuisine": "Jewish Appetizing",
+      "price_range": "$$",
+      "neighborhood": "Lower East Side",
+      "rating": 4.4,
+      "tags": ["deli", "historic", "seafood"],
+      "description": "Historic Jewish appetizing store",
+      "avg_meal_cost": 30
+    }
+  ],
+  "Los Angeles": [
+    {
+      "id": "LAX_REST_01",
+      "name": "Nobu Los Angeles",
+      "cuisine": "Japanese",
+      "price_range": "$$$$",
+      "neighborhood": "West Hollywood",
+      "rating": 4.6,
+      "tags": ["fine_dining", "japanese", "luxury"],
+      "description": "Celebrity-favorite Japanese restaurant",
+      "avg_meal_cost": 150
+    },
+    {
+      "id": "LAX_REST_02",
+      "name": "In-N-Out Burger",
+      "cuisine": "American Fast Food",
+      "price_range": "$",
+      "neighborhood": "Multiple Locations",
+      "rating": 4.2,
+      "tags": ["burger", "fast_food", "local"],
+      "description": "Iconic California burger chain",
+      "avg_meal_cost": 10
+    },
+    {
+      "id": "LAX_REST_03",
+      "name": "Providence",
+      "cuisine": "Seafood",
+      "price_range": "$$$$",
+      "neighborhood": "Hollywood",
+      "rating": 4.8,
+      "tags": ["fine_dining", "seafood", "luxury"],
+      "description": "Two-Michelin-starred seafood restaurant",
+      "avg_meal_cost": 250
+    },
+    {
+      "id": "LAX_REST_04",
+      "name": "Pink's Hot Dogs",
+      "cuisine": "American",
+      "price_range": "$",
+      "neighborhood": "Hollywood",
+      "rating": 4.0,
+      "tags": ["hot_dogs", "casual", "historic"],
+      "description": "Famous hot dog stand since 1939",
+      "avg_meal_cost": 12
+    },
+    {
+      "id": "LAX_REST_05",
+      "name": "Guelaguetza",
+      "cuisine": "Mexican",
+      "price_range": "$$",
+      "neighborhood": "Koreatown",
+      "rating": 4.4,
+      "tags": ["mexican", "authentic", "local"],
+      "description": "Authentic Oaxacan Mexican cuisine",
+      "avg_meal_cost": 35
+    }
+  ],
+  "Chicago": [
+    {
+      "id": "CHI_REST_01",
+      "name": "Alinea",
+      "cuisine": "Contemporary American",
+      "price_range": "$$$$",
+      "neighborhood": "Lincoln Park",
+      "rating": 4.9,
+      "tags": ["fine_dining", "molecular_gastronomy", "luxury"],
+      "description": "Three-Michelin-starred avant-garde restaurant",
+      "avg_meal_cost": 400
+    },
+    {
+      "id": "CHI_REST_02",
+      "name": "Lou Malnati's",
+      "cuisine": "Pizza",
+      "price_range": "$$",
+      "neighborhood": "Multiple Locations",
+      "rating": 4.3,
+      "tags": ["pizza", "deep_dish", "local"],
+      "description": "Famous Chicago deep dish pizza",
+      "avg_meal_cost": 25
+    },
+    {
+      "id": "CHI_REST_03",
+      "name": "Portillo's",
+      "cuisine": "American",
+      "price_range": "$",
+      "neighborhood": "Multiple Locations",
+      "rating": 4.1,
+      "tags": ["hot_dogs", "italian_beef", "casual"],
+      "description": "Chicago-style hot dogs and Italian beef",
+      "avg_meal_cost": 15
+    },
+    {
+      "id": "CHI_REST_04",
+      "name": "Girl & The Goat",
+      "cuisine": "Contemporary American",
+      "price_range": "$$$",
+      "neighborhood": "West Loop",
+      "rating": 4.5,
+      "tags": ["contemporary", "farm_to_table", "trendy"],
+      "description": "Celebrity chef Stephanie Izard's restaurant",
+      "avg_meal_cost": 80
+    },
+    {
+      "id": "CHI_REST_05",
+      "name": "Giordano's",
+      "cuisine": "Pizza",
+      "price_range": "$$",
+      "neighborhood": "Multiple Locations",
+      "rating": 4.2,
+      "tags": ["pizza", "deep_dish", "casual"],
+      "description": "Another famous Chicago deep dish spot",
+      "avg_meal_cost": 30
+    }
+  ],
+  "Houston": [
+    {
+      "id": "HOU_REST_01",
+      "name": "Killen's BBQ",
+      "cuisine": "Texas BBQ",
+      "price_range": "$$",
+      "neighborhood": "Pearland",
+      "rating": 4.6,
+      "tags": ["bbq", "texas", "casual"],
+      "description": "Award-winning Texas barbecue",
+      "avg_meal_cost": 35
+    },
+    {
+      "id": "HOU_REST_02",
+      "name": "Pappas Bros. Steakhouse",
+      "cuisine": "Steakhouse",
+      "price_range": "$$$$",
+      "neighborhood": "Galleria",
+      "rating": 4.7,
+      "tags": ["steakhouse", "luxury", "fine_dining"],
+      "description": "Premium steakhouse with extensive wine list",
+      "avg_meal_cost": 150
+    },
+    {
+      "id": "HOU_REST_03",
+      "name": "Ninfa's on Navigation",
+      "cuisine": "Mexican",
+      "price_range": "$$",
+      "neighborhood": "East End",
+      "rating": 4.3,
+      "tags": ["mexican", "fajitas", "local"],
+      "description": "Home of the original fajita",
+      "avg_meal_cost": 30
+    },
+    {
+      "id": "HOU_REST_04",
+      "name": "The Breakfast Klub",
+      "cuisine": "Southern",
+      "price_range": "$$",
+      "neighborhood": "Midtown",
+      "rating": 4.4,
+      "tags": ["breakfast", "southern", "soul_food"],
+      "description": "Famous for chicken and waffles",
+      "avg_meal_cost": 20
+    },
+    {
+      "id": "HOU_REST_05",
+      "name": "Uchi",
+      "cuisine": "Japanese",
+      "price_range": "$$$",
+      "neighborhood": "Montrose",
+      "rating": 4.5,
+      "tags": ["japanese", "sushi", "contemporary"],
+      "description": "Contemporary Japanese cuisine",
+      "avg_meal_cost": 100
+    }
+  ],
+  "Phoenix": [
+    {
+      "id": "PHX_REST_01",
+      "name": "Pizzeria Bianco",
+      "cuisine": "Pizza",
+      "price_range": "$$",
+      "neighborhood": "Downtown",
+      "rating": 4.6,
+      "tags": ["pizza", "artisanal", "local"],
+      "description": "James Beard Award-winning pizza",
+      "avg_meal_cost": 30
+    },
+    {
+      "id": "PHX_REST_02",
+      "name": "FnB",
+      "cuisine": "Contemporary American",
+      "price_range": "$$$",
+      "neighborhood": "Old Town Scottsdale",
+      "rating": 4.4,
+      "tags": ["farm_to_table", "local", "contemporary"],
+      "description": "Farm-to-table contemporary cuisine",
+      "avg_meal_cost": 75
+    },
+    {
+      "id": "PHX_REST_03",
+      "name": "Barrio Cafe",
+      "cuisine": "Mexican",
+      "price_range": "$$",
+      "neighborhood": "Central Phoenix",
+      "rating": 4.3,
+      "tags": ["mexican", "authentic", "local"],
+      "description": "Authentic Mexican cuisine",
+      "avg_meal_cost": 35
+    },
+    {
+      "id": "PHX_REST_04",
+      "name": "Kai",
+      "cuisine": "Contemporary American",
+      "price_range": "$$$$",
+      "neighborhood": "Gila River",
+      "rating": 4.7,
+      "tags": ["fine_dining", "luxury", "native_american"],
+      "description": "Five-star restaurant with Native American influences",
+      "avg_meal_cost": 200
+    },
+    {
+      "id": "PHX_REST_05",
+      "name": "Matt's Big Breakfast",
+      "cuisine": "American",
+      "price_range": "$$",
+      "neighborhood": "Downtown",
+      "rating": 4.2,
+      "tags": ["breakfast", "casual", "local"],
+      "description": "Popular breakfast spot",
+      "avg_meal_cost": 20
+    }
+  ],
+  "Philadelphia": [
+    {
+      "id": "PHL_REST_01",
+      "name": "Zahav",
+      "cuisine": "Israeli",
+      "price_range": "$$$",
+      "neighborhood": "Society Hill",
+      "rating": 4.7,
+      "tags": ["israeli", "fine_dining", "award_winning"],
+      "description": "James Beard Award-winning Israeli restaurant",
+      "avg_meal_cost": 85
+    },
+    {
+      "id": "PHL_REST_02",
+      "name": "Pat's King of Steaks",
+      "cuisine": "American",
+      "price_range": "$",
+      "neighborhood": "South Philadelphia",
+      "rating": 4.1,
+      "tags": ["cheesesteak", "casual", "historic"],
+      "description": "Home of the original Philly cheesesteak",
+      "avg_meal_cost": 12
+    },
+    {
+      "id": "PHL_REST_03",
+      "name": "Vernick Food & Drink",
+      "cuisine": "Contemporary American",
+      "price_range": "$$$",
+      "neighborhood": "Rittenhouse Square",
+      "rating": 4.5,
+      "tags": ["contemporary", "fine_dining", "local"],
+      "description": "Contemporary American cuisine",
+      "avg_meal_cost": 90
+    },
+    {
+      "id": "PHL_REST_04",
+      "name": "Reading Terminal Market",
+      "cuisine": "Various",
+      "price_range": "$$",
+      "neighborhood": "Center City",
+      "rating": 4.4,
+      "tags": ["market", "local", "various"],
+      "description": "Historic food market with diverse vendors",
+      "avg_meal_cost": 25
+    },
+    {
+      "id": "PHL_REST_05",
+      "name": "Amada",
+      "cuisine": "Spanish",
+      "price_range": "$$$",
+      "neighborhood": "Old City",
+      "rating": 4.3,
+      "tags": ["spanish", "tapas", "fine_dining"],
+      "description": "Spanish tapas restaurant",
+      "avg_meal_cost": 70
+    }
+  ],
+  "San Antonio": [
+    {
+      "id": "SAT_REST_01",
+      "name": "Mi Tierra Cafe y Panaderia",
+      "cuisine": "Mexican",
+      "price_range": "$$",
+      "neighborhood": "Market Square",
+      "rating": 4.3,
+      "tags": ["mexican", "historic", "local"],
+      "description": "Historic Mexican restaurant and bakery",
+      "avg_meal_cost": 25
+    },
+    {
+      "id": "SAT_REST_02",
+      "name": "Boudro's Texas Bistro",
+      "cuisine": "Texas",
+      "price_range": "$$$",
+      "neighborhood": "River Walk",
+      "rating": 4.2,
+      "tags": ["texas", "river_walk", "fine_dining"],
+      "description": "Texas bistro on the River Walk",
+      "avg_meal_cost": 60
+    },
+    {
+      "id": "SAT_REST_03",
+      "name": "The Esquire Tavern",
+      "cuisine": "American",
+      "price_range": "$$",
+      "neighborhood": "River Walk",
+      "rating": 4.1,
+      "tags": ["bar", "historic", "casual"],
+      "description": "Historic bar and restaurant",
+      "avg_meal_cost": 35
+    },
+    {
+      "id": "SAT_REST_04",
+      "name": "Cured",
+      "cuisine": "American",
+      "price_range": "$$$",
+      "neighborhood": "Pearl District",
+      "rating": 4.4,
+      "tags": ["charcuterie", "farm_to_table", "contemporary"],
+      "description": "Charcuterie-focused restaurant",
+      "avg_meal_cost": 65
+    },
+    {
+      "id": "SAT_REST_05",
+      "name": "La Fonda on Main",
+      "cuisine": "Mexican",
+      "price_range": "$$",
+      "neighborhood": "Monte Vista",
+      "rating": 4.2,
+      "tags": ["mexican", "authentic", "local"],
+      "description": "Authentic Mexican cuisine",
+      "avg_meal_cost": 30
+    }
+  ],
+  "San Diego": [
+    {
+      "id": "SAN_REST_01",
+      "name": "Addison",
+      "cuisine": "Contemporary American",
+      "price_range": "$$$$",
+      "neighborhood": "Carmel Valley",
+      "rating": 4.8,
+      "tags": ["fine_dining", "luxury", "award_winning"],
+      "description": "Five-star restaurant with ocean views",
+      "avg_meal_cost": 250
+    },
+    {
+      "id": "SAN_REST_02",
+      "name": "Hodad's",
+      "cuisine": "American",
+      "price_range": "$",
+      "neighborhood": "Ocean Beach",
+      "rating": 4.2,
+      "tags": ["burger", "casual", "beach"],
+      "description": "Famous beach burger joint",
+      "avg_meal_cost": 15
+    },
+    {
+      "id": "SAN_REST_03",
+      "name": "Juniper & Ivy",
+      "cuisine": "Contemporary American",
+      "price_range": "$$$",
+      "neighborhood": "Little Italy",
+      "rating": 4.4,
+      "tags": ["contemporary", "fine_dining", "local"],
+      "description": "Contemporary American cuisine",
+      "avg_meal_cost": 85
+    },
+    {
+      "id": "SAN_REST_04",
+      "name": "Puesto",
+      "cuisine": "Mexican",
+      "price_range": "$$",
+      "neighborhood": "Multiple Locations",
+      "rating": 4.3,
+      "tags": ["mexican", "tacos", "contemporary"],
+      "description": "Contemporary Mexican tacos",
+      "avg_meal_cost": 25
+    },
+    {
+      "id": "SAN_REST_05",
+      "name": "The Crack Shack",
+      "cuisine": "American",
+      "price_range": "$$",
+      "neighborhood": "Little Italy",
+      "rating": 4.1,
+      "tags": ["chicken", "casual", "local"],
+      "description": "Famous fried chicken restaurant",
+      "avg_meal_cost": 20
+    }
+  ],
+  "Dallas": [
+    {
+      "id": "DFW_REST_01",
+      "name": "Uchi",
+      "cuisine": "Japanese",
+      "price_range": "$$$",
+      "neighborhood": "Uptown",
+      "rating": 4.6,
+      "tags": ["japanese", "sushi", "fine_dining"],
+      "description": "Contemporary Japanese cuisine",
+      "avg_meal_cost": 120
+    },
+    {
+      "id": "DFW_REST_02",
+      "name": "Pecan Lodge",
+      "cuisine": "Texas BBQ",
+      "price_range": "$$",
+      "neighborhood": "Deep Ellum",
+      "rating": 4.5,
+      "tags": ["bbq", "texas", "casual"],
+      "description": "Award-winning Texas barbecue",
+      "avg_meal_cost": 30
+    },
+    {
+      "id": "DFW_REST_03",
+      "name": "FT33",
+      "cuisine": "Contemporary American",
+      "price_range": "$$$",
+      "neighborhood": "Design District",
+      "rating": 4.4,
+      "tags": ["contemporary", "farm_to_table", "fine_dining"],
+      "description": "Farm-to-table contemporary cuisine",
+      "avg_meal_cost": 90
+    },
+    {
+      "id": "DFW_REST_04",
+      "name": "Lockhart Smokehouse",
+      "cuisine": "Texas BBQ",
+      "price_range": "$$",
+      "neighborhood": "Bishop Arts",
+      "rating": 4.3,
+      "tags": ["bbq", "texas", "casual"],
+      "description": "Traditional Texas barbecue",
+      "avg_meal_cost": 25
+    },
+    {
+      "id": "DFW_REST_05",
+      "name": "Cattleack Barbeque",
+      "cuisine": "Texas BBQ",
+      "price_range": "$$",
+      "neighborhood": "Farmer's Branch",
+      "rating": 4.7,
+      "tags": ["bbq", "texas", "award_winning"],
+      "description": "Award-winning Texas barbecue",
+      "avg_meal_cost": 35
+    }
+  ],
+  "San Jose": [
+    {
+      "id": "SJC_REST_01",
+      "name": "Manresa",
+      "cuisine": "Contemporary American",
+      "price_range": "$$$$",
+      "neighborhood": "Los Gatos",
+      "rating": 4.8,
+      "tags": ["fine_dining", "luxury", "award_winning"],
+      "description": "Three-Michelin-starred restaurant",
+      "avg_meal_cost": 300
+    },
+    {
+      "id": "SJC_REST_02",
+      "name": "La Foret",
+      "cuisine": "French",
+      "price_range": "$$$",
+      "neighborhood": "New Almaden",
+      "rating": 4.4,
+      "tags": ["french", "fine_dining", "romantic"],
+      "description": "Romantic French restaurant",
+      "avg_meal_cost": 100
+    },
+    {
+      "id": "SJC_REST_03",
+      "name": "Original Joe's",
+      "cuisine": "Italian",
+      "price_range": "$$",
+      "neighborhood": "Downtown",
+      "rating": 4.2,
+      "tags": ["italian", "historic", "local"],
+      "description": "Historic Italian restaurant",
+      "avg_meal_cost": 40
+    },
+    {
+      "id": "SJC_REST_04",
+      "name": "Falafel's Drive-In",
+      "cuisine": "Middle Eastern",
+      "price_range": "$",
+      "neighborhood": "West San Jose",
+      "rating": 4.3,
+      "tags": ["falafel", "casual", "local"],
+      "description": "Famous falafel drive-in",
+      "avg_meal_cost": 12
+    },
+    {
+      "id": "SJC_REST_05",
+      "name": "The Table",
+      "cuisine": "Contemporary American",
+      "price_range": "$$$",
+      "neighborhood": "Willow Glen",
+      "rating": 4.3,
+      "tags": ["contemporary", "farm_to_table", "fine_dining"],
+      "description": "Farm-to-table contemporary cuisine",
+      "avg_meal_cost": 75
+    }
+  ]
+}
